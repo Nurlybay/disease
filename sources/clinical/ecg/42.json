@@ -94,10 +94,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/42.png",
+  "file": "media/clinical/ecg/42.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flipped_Posterior_STEMI_ECG.png/1280px-Flipped_Posterior_STEMI_ECG.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "sha256": "8b1504ac68a39e17a3915accfe531f98bc9ef5464adea4f2a29d4e908e744aed",
   "sourceTitle": "Flipped Posterior STEMI ECG.png",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено."
 }

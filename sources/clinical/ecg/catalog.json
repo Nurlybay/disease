@@ -662,15 +662,15 @@
     "reference": "https://ecg.utah.edu/lesson/9",
     "marks": [],
     "sourceTitle": "Flipped Posterior STEMI ECG.png",
-    "file": "media/clinical/ecg/42.png",
+    "file": "media/clinical/ecg/42.webp",
     "format": "Зеркальная учебная иллюстрация",
     "author": "https://i1.wp.com/lifeinthefastlane.com/wp-content/uploads/2011/09/Posterior-MI.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Flipped_Posterior_STEMI_ECG.png",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "8b1504ac68a39e17a3915accfe531f98bc9ef5464adea4f2a29d4e908e744aed"
+    "sha256": "08881dfc6e9ee0a36e6d3cd92095ca50ada349007b86515e9781f67e9debf6b1"
   },
   {
     "id": "ecg-topic-43",

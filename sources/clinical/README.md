@@ -9,7 +9,7 @@
 | `media/clinical/heart-01.mp3` | [HROgg.ogg](https://commons.wikimedia.org/wiki/File:HROgg.ogg), James Heilman, MD | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | OGG → MP3; темп, высота, структура не изменены |
 | `media/clinical/heart-02.mp3` | [AfibO.ogg](https://commons.wikimedia.org/wiki/File:AfibO.ogg), James Heilman, MD | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | OGG → MP3; производный файл распространяется под CC BY-SA 3.0 |
 | `media/clinical/ecg-01.jpg` | [Afib ecg (CardioNetworks ECGpedia).jpg](https://commons.wikimedia.org/wiki/File:Afib_ecg_(CardioNetworks_ECGpedia).jpg), CardioNetworks / ECGpedia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Изображение без изменений; рамки интерфейса — разметка для обсуждения |
-| `media/clinical/ecg-02.jpg` | [Acute pericarditis.jpg](https://commons.wikimedia.org/wiki/File:Acute_pericarditis.jpg), James Heilman, MD | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Изображение без изменений; рамки интерфейса — разметка для обсуждения |
+| `media/clinical/ecg-02.webp` | [Acute pericarditis.jpg](https://commons.wikimedia.org/wiki/File:Acute_pericarditis.jpg), James Heilman, MD | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Уменьшено до 2400 px по ширине, формат WebP, содержание без изменений; рамки интерфейса — разметка для обсуждения |
 
 Разметка рамками для каждого изображения предоставляется под той же
 лицензией CC BY-SA, что и соответствующее изображение. Авторы оригиналов

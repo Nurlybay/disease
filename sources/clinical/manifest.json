@@ -64,7 +64,7 @@
   {
     "id": "ecg02",
     "kind": "ecg",
-    "file": "media/clinical/ecg-02.jpg",
+    "file": "media/clinical/ecg-02.webp",
     "title": "ЭКГ 02",
     "prompt": "Опишите изменения ST в разных отведениях. Достаточно ли одной ЭКГ для окончательного диагноза?",
     "diagnosis": "ЭКГ из случая острого перикардита",
@@ -78,7 +78,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Acute_pericarditis.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Исходная фотография без изменений; учебные рамки накладываются интерфейсом.",
+    "changes": "Уменьшено до 2400 px по ширине, формат WebP; содержание не изменено; учебные рамки накладываются интерфейсом.",
     "marks": [
       {
         "x": 1,
@@ -95,7 +95,7 @@
         "label": "2 · V5"
       }
     ],
-    "sha256": "75be758424056751f737b87c412acadaee7874c82f4817bc4b75482a7b188486",
+    "sha256": "8f3910d1d5b9dae1a85203c3ea39b261cef57f5c4d63335d21374a83280b8238",
     "checked": "2026-09-07",
     "clinicalReview": "Author source label checked; local faculty review pending."
   },
