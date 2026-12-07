@@ -10,7 +10,7 @@
   function selectDictionary(){dictionary=(lang==='en'?root.EN_MESSAGES:root.KK_MESSAGES)||{};keys=Object.keys(dictionary).filter(function(k){return k.length>=3;}).sort(function(a,b){return b.length-a.length;});if(cache)cache.clear();stamp=lang+':'+(++dictionaryVersion);}
   selectDictionary();
   // Only the selected language's catalog is downloaded (each is ~0.5 MB); Russian needs none.
-  var LOCALE_VERSION='lazy-v1', GLOBALS={en:'EN_MESSAGES',kk:'KK_MESSAGES'}, pending={};
+  var LOCALE_VERSION='123709bcf0', GLOBALS={en:'EN_MESSAGES',kk:'KK_MESSAGES'}, pending={};
   var scriptBase=typeof document!=='undefined'&&document.currentScript&&document.currentScript.src||(typeof location!=='undefined'?location.href:'');
   function loadDictionary(value,done){
     if(value==='ru'||root[GLOBALS[value]]||typeof document==='undefined'){done();return;}

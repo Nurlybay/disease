@@ -54,7 +54,7 @@
       document.head.appendChild(s);
     }
 
-    function loadApp() { load('app.js?v=clinical-review-v2'); }
+    function loadApp() { load('app.js?v=917d12b969'); }
 
     /* Скрипты страницы стоят в конце <body>, поэтому к моменту динамической
        загрузки DOM уже разобран и init() внутри app.js может стартовать сразу. */

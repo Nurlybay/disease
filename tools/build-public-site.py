@@ -1,7 +1,8 @@
 """Build Pages without protected case/teacher/workshop scripts."""
-import json,shutil
+import json,shutil,subprocess,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
+subprocess.run([sys.executable,str(root/'tools/stamp-assets.py'),'--check'],check=True)
 out=root/'.public-site'
 if out.exists():shutil.rmtree(out)
 shutil.copytree(root/'site',out)
