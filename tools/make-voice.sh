@@ -61,7 +61,7 @@ say_line() {
     fi
     ffmpeg -y -v error -i /tmp/_v.mp3 -af \
       "highpass=f=85,lowpass=f=8200,adelay=250|250,apad=pad_dur=0.5,loudnorm=I=-16:TP=-1.5:LRA=11" \
-      -ar 44100 -ac 1 -b:a 128k "$OUT/$name.mp3"
+      -ar 24000 -ac 1 -b:a 56k "$OUT/$name.mp3"
     printf '  %-14s %5.2fs  %s\n' "$name" \
       "$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/$name.mp3")" "$text"
     return 0

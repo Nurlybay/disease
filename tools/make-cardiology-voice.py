@@ -38,7 +38,7 @@ async def main():
       with tempfile.TemporaryDirectory(prefix='disease-tts-') as tmp:
        raw=pathlib.Path(tmp)/'voice.mp3'
        await asyncio.wait_for(edge_tts.Communicate(spoken,voice,rate=rate,pitch=pitch).save(str(raw)),45)
-       subprocess.run(['ffmpeg','-v','error','-y','-i',str(raw),'-af','highpass=f=85,lowpass=f=8200,loudnorm=I=-16:TP=-1.5:LRA=11','-ar','44100','-ac','1','-b:a','128k',str(out)],check=True)
+       subprocess.run(['ffmpeg','-v','error','-y','-i',str(raw),'-af','highpass=f=85,lowpass=f=8200,loudnorm=I=-16:TP=-1.5:LRA=11','-ar','24000','-ac','1','-b:a','56k',str(out)],check=True)
        duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(out)]))
        if duration<max(.3,len(text)/45):
         out.unlink();raise ValueError('Truncated speech')
