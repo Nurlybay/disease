@@ -79,6 +79,9 @@ async function finish(){while(tasks.length)await tasks.shift();}
  const imported=CC.importText(CC.exportText(draft)).draft;assert.equal(imported.exams[0].media.video,media.video);assert.equal(CC.inflate(imported).exams[0].media.video,media.video);
  assert.equal(CC.normalizeMedia({image:'javascript:alert(1)',video:media.video}),null);
  assert.equal(CC.normalizeMedia({image:'https://user:pass@host/a.png'}),null);
+ assert.equal(CC.normalizeMedia({image:'https://medqadam.com/media/patients/copd-tulegenov.png'}).image,'https://medqadam.com/media/patients/copd-tulegenov.webp');
+ {const line=fs.readFileSync('supabase/functions/teacher-media/index.ts','utf8').split('\n').find(l=>l.startsWith('const PATIENTS='));assert.deepEqual(JSON.parse(line.slice(line.indexOf('['),line.lastIndexOf(']')+1)),JSON.parse(JSON.stringify(CC.PATIENTS)));
+  for(const x of CC.PATIENTS)assert(fs.existsSync('site/'+new URL(x.image).pathname.slice(1)),x.image);}
  assert.equal(CC.normalizeMedia({image:media.image,video:'data:text/html,x'}).video,'');
  const sceneMedia={...media,description:'Пациент показывает сухую кожу на кисти',detail:jobs.get(id).image_url};
  draft.patient.appearance={image:jobs.get(portrait).image_url};draft.questions=[{id:'q.complaint',label:'Что беспокоит?',text:'Болит рука',media:sceneMedia}];draft.exams=[];

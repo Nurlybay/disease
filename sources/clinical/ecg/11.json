@@ -80,8 +80,9 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/11.jpg",
-  "sha256": "f373ccb33f0a4b9ad816c23cd2e97156d8548eb5c99a322de7ad48f29ba6ecbd",
+  "file": "media/clinical/ecg/11.webp",
+  "sha256": "da2fa6d55e82bc04c3406e158d666c2f6ad083a256a95b3611c253ca7ce7301b",
   "sourceTitle": "Supraventricular trigeminy, ECG.jpg",
-  "checked": "2026-10-07"
+  "checked": "2026-10-07",
+  "changes": "Перекодировано в WebP; содержание не изменено."
 }

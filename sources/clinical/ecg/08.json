@@ -76,8 +76,9 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/08.jpg",
-  "sha256": "db42949a4a5c8fb404cfeca0412337b65dbb6c441c269d7a9187ad57ca17dbef",
+  "file": "media/clinical/ecg/08.webp",
+  "sha256": "eec00720184eb758636a7f8ba8e2be6504b9c2e3c83fedf601f1f92cef38f39b",
   "sourceTitle": "PVC10.JPG",
-  "checked": "2026-10-07"
+  "checked": "2026-10-07",
+  "changes": "Уменьшено до 2400 px по ширине, формат WebP; содержание не изменено."
 }

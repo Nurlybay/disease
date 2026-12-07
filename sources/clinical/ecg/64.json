@@ -94,10 +94,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/64.jpg",
+  "file": "media/clinical/ecg/64.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pulmonary_embolism_ECG.jpg/500px-Pulmonary_embolism_ECG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "sha256": "508d1ea2299034053b818586649ec5707d9e6cf8258601b3e27d23c45d7e065a",
+  "sha256": "c62bca7a40f6606e5c66011d4d6206bc5e8a6ea300c2fc03e1167c2c6f39be2b",
   "sourceTitle": "Pulmonary embolism ECG.jpg",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 500 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 500 px, формат WebP; содержание не изменено."
 }

@@ -99,10 +99,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/40.jpg",
+  "file": "media/clinical/ecg/40.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/ECG_001.jpg/1280px-ECG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "sha256": "2cdb570f143a21f9019f1f191b581e4e351c143b1e7154c7bd44aa0803fa005c",
+  "sha256": "c93c6ed8fc499ce0c1c6857ee920ca2feb23d712f7027e919a34b982f634818b",
   "sourceTitle": "ECG 001.jpg",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено."
 }

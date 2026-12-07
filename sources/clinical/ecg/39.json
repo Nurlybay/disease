@@ -94,10 +94,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/39.jpg",
+  "file": "media/clinical/ecg/39.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/AnteriorLateralMI.jpg/1280px-AnteriorLateralMI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "sha256": "04c26da5980b18f261024ce19bf7c0a187c261367a363c04631b8d0f9cac5193",
+  "sha256": "5cbc49633dcce84606dfa0eee65daf553816114d23c9c65612318c4df313f296",
   "sourceTitle": "AnteriorLateralMI.jpg",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено."
 }

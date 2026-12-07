@@ -2,7 +2,7 @@
   {
     "id": "ecg01",
     "kind": "ecg",
-    "file": "media/clinical/ecg-01.jpg",
+    "file": "media/clinical/ecg-01.webp",
     "title": "ЭКГ 01",
     "prompt": "Оцените регулярность RR и предсердную активность. Какие признаки поддерживают вашу гипотезу?",
     "diagnosis": "Фибрилляция предсердий",
@@ -16,7 +16,7 @@
     "source": "https://commons.wikimedia.org/wiki/File:Afib_ecg_(CardioNetworks_ECGpedia).jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "changes": "Без изменений изображения.",
+    "changes": "Перекодировано в WebP; содержание не изменено.",
     "marks": [
       {
         "x": 3,
@@ -33,7 +33,7 @@
         "label": "2 · длинная II"
       }
     ],
-    "sha256": "79f50b562f888e5be7341141b844555c9d13ac6c31a4c4b9012c1c63c122ee03",
+    "sha256": "cc9dcd2194fb5f5e182108f37fcf1bf83f3f6fdedfa484a37b4992be42bc8f02",
     "checked": "2026-09-07",
     "clinicalReview": "Author source label checked; local faculty review pending."
   },

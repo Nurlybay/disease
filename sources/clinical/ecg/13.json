@@ -94,10 +94,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/13.jpg",
+  "file": "media/clinical/ecg/13.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Atrial_Flutter_Unlabeled.jpg/1280px-Atrial_Flutter_Unlabeled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "sha256": "cb504ba39c3c59bc4288082794632035d536d148203c1064c97d0045a5d29368",
+  "sha256": "0386cb6923be4c99f590a371269b5e5e247b17ea0e238401f31dd6e8e9260c58",
   "sourceTitle": "Atrial Flutter Unlabeled.jpg",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено."
 }

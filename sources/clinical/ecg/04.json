@@ -80,8 +80,9 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/04.jpg",
-  "sha256": "0dfa0841cb9643073b4bc7c62a50119766e3fa56b73bd74b41eb82d261f37019",
+  "file": "media/clinical/ecg/04.webp",
+  "sha256": "1d16a0922faf4922769c4817fda207b8ee5909c143167a60a209486695bd735d",
   "sourceTitle": "ECG Sinus Arrhythmia 79 bpm.jpg",
-  "checked": "2026-10-07"
+  "checked": "2026-10-07",
+  "changes": "Перекодировано в WebP; содержание не изменено."
 }

@@ -80,8 +80,9 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/02.jpg",
-  "sha256": "727ff5d88904feca47f53867bb2410767c208a88c40cdeb9345a06e01de52950",
+  "file": "media/clinical/ecg/02.webp",
+  "sha256": "4ddac532ed976a3ec3b466e8c4c4b067ba9406559b53c2e2d3cf3b029fa7569a",
   "sourceTitle": "ECG Sinus Tachycardia 132 bpm.jpg",
-  "checked": "2026-10-07"
+  "checked": "2026-10-07",
+  "changes": "Перекодировано в WebP; содержание не изменено."
 }

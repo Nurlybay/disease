@@ -80,8 +80,9 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/03.jpg",
-  "sha256": "c2ef6841f66807d53014e401d1bac6a6c019a95858f8f0c67d8761ae27c691ac",
+  "file": "media/clinical/ecg/03.webp",
+  "sha256": "df3939d349959f3225830e3ce1ae37a0892e7543ce841ac6e8163253e451db6c",
   "sourceTitle": "ECG Sinus Bradycardia 49 bpm.jpg",
-  "checked": "2026-10-07"
+  "checked": "2026-10-07",
+  "changes": "Перекодировано в WebP; содержание не изменено."
 }

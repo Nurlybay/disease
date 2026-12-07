@@ -94,10 +94,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/31.jpg",
+  "file": "media/clinical/ecg/31.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Left_bundle_branch_block.jpg/1280px-Left_bundle_branch_block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "sha256": "b663270ea457eaa1d34aaec076e4f1e9e287bf9f4892b546fd477370728bb3c5",
+  "sha256": "6ca405d99fc17abff1a0b8e89f880446dc6e04425c49466b37c0da8d5dd666fd",
   "sourceTitle": "Left bundle branch block.jpg",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено."
 }

@@ -94,10 +94,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/24.jpg",
+  "file": "media/clinical/ecg/24.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/FirstAVBlockAll.jpg/500px-FirstAVBlockAll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "sha256": "2473a5bdc0b75081a8bff1c87223cad364be2baddc6f69bb1b364a7d00bfc85b",
+  "sha256": "5cc2575c465f11c372a3aa9d8bb922c9cd8a41d58c37344784c6b7a53d860844",
   "sourceTitle": "FirstAVBlockAll.jpg",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 500 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 500 px, формат WebP; содержание не изменено."
 }

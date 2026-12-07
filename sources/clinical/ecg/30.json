@@ -94,10 +94,10 @@
       "hidden": ""
     }
   },
-  "file": "media/clinical/ecg/30.jpg",
+  "file": "media/clinical/ecg/30.webp",
   "downloadedUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Right_Bundle_branch_block.jpg/1280px-Right_Bundle_branch_block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "sha256": "b07ab253264c7dc08876465bc2fc1ea113db182ca77b649697d81db29498a302",
+  "sha256": "bc8da801a96c2c85bd533a99e3a178220931db438e0e2f9d2b36ca223b6c5491",
   "sourceTitle": "Right Bundle branch block.jpg",
   "checked": "2026-10-07",
-  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено."
+  "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено."
 }

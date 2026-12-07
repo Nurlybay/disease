@@ -265,9 +265,11 @@
       try { var u = new URL(s); return u.protocol === 'https:' && !u.username && !u.password ? u.href : ''; }
       catch (e) { return ''; }
     }
-    var image = url(raw.image), video = url(raw.video);
+    // Cases saved before the WebP switch still point at the removed PNG portraits.
+    function legacy(s) { return s.replace(/^(https:\/\/medqadam\.com\/media\/patients\/[a-z-]+)\.png$/, '$1.webp'); }
+    var image = legacy(url(raw.image)), video = url(raw.video);
     if (!image) return null;
-    return { image: image, video: video, detail: url(raw.detail), synthetic: true,
+    return { image: image, video: video, detail: legacy(url(raw.detail)), synthetic: true,
       description: typeof raw.description==='string' ? raw.description.slice(0,1500) : '',
       patientKey: typeof raw.patientKey==='string' ? raw.patientKey : '',
       jobId: /^[0-9a-f-]{36}$/i.test(raw.jobId || '') ? raw.jobId : '' };

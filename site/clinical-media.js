@@ -2,7 +2,7 @@
    Author labels checked 2026-09-07; not independently adjudicated by a local clinical instructor.
    SHA-256, provenance and transformations: sources/clinical/manifest.json. */
 window.CLINICAL_MEDIA = [
-  { id:'ecg01', kind:'ecg', file:'media/clinical/ecg-01.jpg', title:'ЭКГ 01',
+  { id:'ecg01', kind:'ecg', file:'media/clinical/ecg-01.webp', title:'ЭКГ 01',
     prompt:'Оцените регулярность RR и предсердную активность. Какие признаки поддерживают вашу гипотезу?',
     diagnosis:'Фибрилляция предсердий',
     findings:['На длинных ритмограммах интервалы RR неодинаковы.','Нет последовательных одинаковых зубцов P перед каждым QRS; базовая линия имеет колебания.','Размеченные полосы II и V1 помогают проверить ритм на длинном фрагменте.'],
@@ -76,15 +76,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/5",
     "marks": [],
     "sourceTitle": "ECG Sinus Tachycardia 132 bpm.jpg",
-    "file": "media/clinical/ecg/02.jpg",
+    "file": "media/clinical/ecg/02.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Ewingdo",
     "source": "https://commons.wikimedia.org/wiki/File:ECG_Sinus_Tachycardia_132_bpm.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "changes": "Без изменений изображения.",
+    "changes": "Перекодировано в WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "727ff5d88904feca47f53867bb2410767c208a88c40cdeb9345a06e01de52950"
+    "sha256": "4ddac532ed976a3ec3b466e8c4c4b067ba9406559b53c2e2d3cf3b029fa7569a"
   },
   {
     "id": "ecg-topic-03",
@@ -102,15 +102,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/5",
     "marks": [],
     "sourceTitle": "ECG Sinus Bradycardia 49 bpm.jpg",
-    "file": "media/clinical/ecg/03.jpg",
+    "file": "media/clinical/ecg/03.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Ewingdo",
     "source": "https://commons.wikimedia.org/wiki/File:ECG_Sinus_Bradycardia_49_bpm.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "changes": "Без изменений изображения.",
+    "changes": "Перекодировано в WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "c2ef6841f66807d53014e401d1bac6a6c019a95858f8f0c67d8761ae27c691ac"
+    "sha256": "df3939d349959f3225830e3ce1ae37a0892e7543ce841ac6e8163253e451db6c"
   },
   {
     "id": "ecg-topic-04",
@@ -128,15 +128,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/5",
     "marks": [],
     "sourceTitle": "ECG Sinus Arrhythmia 79 bpm.jpg",
-    "file": "media/clinical/ecg/04.jpg",
+    "file": "media/clinical/ecg/04.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Ewingdo",
     "source": "https://commons.wikimedia.org/wiki/File:ECG_Sinus_Arrhythmia_79_bpm.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "changes": "Без изменений изображения.",
+    "changes": "Перекодировано в WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "0dfa0841cb9643073b4bc7c62a50119766e3fa56b73bd74b41eb82d261f37019"
+    "sha256": "1d16a0922faf4922769c4817fda207b8ee5909c143167a60a209486695bd735d"
   },
   {
     "id": "ecg-topic-05",
@@ -231,15 +231,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/5",
     "marks": [],
     "sourceTitle": "PVC10.JPG",
-    "file": "media/clinical/ecg/08.jpg",
+    "file": "media/clinical/ecg/08.webp",
     "format": "ЭКГ из открытого источника",
     "author": "James Heilman, MD",
     "source": "https://commons.wikimedia.org/wiki/File:PVC10.JPG",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "changes": "Без изменений изображения.",
+    "changes": "Уменьшено до 2400 px по ширине, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "db42949a4a5c8fb404cfeca0412337b65dbb6c441c269d7a9187ad57ca17dbef"
+    "sha256": "eec00720184eb758636a7f8ba8e2be6504b9c2e3c83fedf601f1f92cef38f39b"
   },
   {
     "id": "ecg-topic-09",
@@ -309,15 +309,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/5",
     "marks": [],
     "sourceTitle": "Supraventricular trigeminy, ECG.jpg",
-    "file": "media/clinical/ecg/11.jpg",
+    "file": "media/clinical/ecg/11.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Jmarchn",
     "source": "https://commons.wikimedia.org/wiki/File:Supraventricular_trigeminy,_ECG.jpg",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "changes": "Без изменений изображения.",
+    "changes": "Перекодировано в WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "f373ccb33f0a4b9ad816c23cd2e97156d8548eb5c99a322de7ad48f29ba6ecbd"
+    "sha256": "da2fa6d55e82bc04c3406e158d666c2f6ad083a256a95b3611c253ca7ce7301b"
   },
   {
     "id": "ecg-topic-13",
@@ -335,15 +335,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/5",
     "marks": [],
     "sourceTitle": "Atrial Flutter Unlabeled.jpg",
-    "file": "media/clinical/ecg/13.jpg",
+    "file": "media/clinical/ecg/13.webp",
     "format": "Учебная схема / иллюстрация",
     "author": "Andrewmeyerson",
     "source": "https://commons.wikimedia.org/wiki/File:Atrial_Flutter_Unlabeled.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "schematic",
-    "sha256": "cb504ba39c3c59bc4288082794632035d536d148203c1064c97d0045a5d29368"
+    "sha256": "0386cb6923be4c99f590a371269b5e5e247b17ea0e238401f31dd6e8e9260c58"
   },
   {
     "id": "ecg-topic-24",
@@ -361,15 +361,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/6",
     "marks": [],
     "sourceTitle": "FirstAVBlockAll.jpg",
-    "file": "media/clinical/ecg/24.jpg",
+    "file": "media/clinical/ecg/24.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Jmarchn",
     "source": "https://commons.wikimedia.org/wiki/File:FirstAVBlockAll.jpg",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 500 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 500 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "2473a5bdc0b75081a8bff1c87223cad364be2baddc6f69bb1b364a7d00bfc85b"
+    "sha256": "5cc2575c465f11c372a3aa9d8bb922c9cd8a41d58c37344784c6b7a53d860844"
   },
   {
     "id": "ecg-topic-25",
@@ -413,15 +413,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/6",
     "marks": [],
     "sourceTitle": "2ndDegreeType2.jpg",
-    "file": "media/clinical/ecg/26.jpg",
+    "file": "media/clinical/ecg/26.webp",
     "format": "ЭКГ из открытого источника",
     "author": "James Heilman, MD",
     "source": "https://commons.wikimedia.org/wiki/File:2ndDegreeType2.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "e3264c03457cf398f2074be28d6e695468453488f4be6aa3ea21c9415337751b"
+    "sha256": "85bd348f521cae5175bebe9a72679e7130454f9b5c4647ce67041e8ff83ceab5"
   },
   {
     "id": "ecg-topic-27",
@@ -516,15 +516,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/6",
     "marks": [],
     "sourceTitle": "Right Bundle branch block.jpg",
-    "file": "media/clinical/ecg/30.jpg",
+    "file": "media/clinical/ecg/30.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Sameem Arif",
     "source": "https://commons.wikimedia.org/wiki/File:Right_Bundle_branch_block.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "b07ab253264c7dc08876465bc2fc1ea113db182ca77b649697d81db29498a302"
+    "sha256": "bc8da801a96c2c85bd533a99e3a178220931db438e0e2f9d2b36ca223b6c5491"
   },
   {
     "id": "ecg-topic-31",
@@ -542,15 +542,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/6",
     "marks": [],
     "sourceTitle": "Left bundle branch block.jpg",
-    "file": "media/clinical/ecg/31.jpg",
+    "file": "media/clinical/ecg/31.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Sameem Arif",
     "source": "https://commons.wikimedia.org/wiki/File:Left_bundle_branch_block.jpg",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "b663270ea457eaa1d34aaec076e4f1e9e287bf9f4892b546fd477370728bb3c5"
+    "sha256": "6ca405d99fc17abff1a0b8e89f880446dc6e04425c49466b37c0da8d5dd666fd"
   },
   {
     "id": "ecg-topic-37",
@@ -619,15 +619,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/9",
     "marks": [],
     "sourceTitle": "AnteriorLateralMI.jpg",
-    "file": "media/clinical/ecg/39.jpg",
+    "file": "media/clinical/ecg/39.webp",
     "format": "ЭКГ из открытого источника",
     "author": "James Heilman, MD",
     "source": "https://commons.wikimedia.org/wiki/File:AnteriorLateralMI.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "04c26da5980b18f261024ce19bf7c0a187c261367a363c04631b8d0f9cac5193"
+    "sha256": "5cbc49633dcce84606dfa0eee65daf553816114d23c9c65612318c4df313f296"
   },
   {
     "id": "ecg-topic-40",
@@ -645,15 +645,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/9",
     "marks": [],
     "sourceTitle": "ECG 001.jpg",
-    "file": "media/clinical/ecg/40.jpg",
+    "file": "media/clinical/ecg/40.webp",
     "format": "ЭКГ из открытого источника",
     "author": "http://en.wikipedia.org/wiki/User:Glenlarson",
     "source": "https://commons.wikimedia.org/wiki/File:ECG_001.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "2cdb570f143a21f9019f1f191b581e4e351c143b1e7154c7bd44aa0803fa005c"
+    "sha256": "c93c6ed8fc499ce0c1c6857ee920ca2feb23d712f7027e919a34b982f634818b"
   },
   {
     "id": "ecg-topic-41",
@@ -671,15 +671,15 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://ecg.utah.edu/lesson/9",
     "marks": [],
     "sourceTitle": "AnteriorLateralMI.jpg",
-    "file": "media/clinical/ecg/39.jpg",
+    "file": "media/clinical/ecg/39.webp",
     "format": "ЭКГ из открытого источника",
     "author": "James Heilman, MD",
     "source": "https://commons.wikimedia.org/wiki/File:AnteriorLateralMI.jpg",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 1280 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "04c26da5980b18f261024ce19bf7c0a187c261367a363c04631b8d0f9cac5193"
+    "sha256": "5cbc49633dcce84606dfa0eee65daf553816114d23c9c65612318c4df313f296"
   },
   {
     "id": "ecg-topic-42",
@@ -875,14 +875,14 @@ window.CLINICAL_MEDIA=window.CLINICAL_MEDIA.concat([
     "reference": "https://www.msdmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe",
     "marks": [],
     "sourceTitle": "Pulmonary embolism ECG.jpg",
-    "file": "media/clinical/ecg/64.jpg",
+    "file": "media/clinical/ecg/64.webp",
     "format": "ЭКГ из открытого источника",
     "author": "Walter Serra, Giuseppe De Iaco, Claudio Reverberi and Tiziano Gherli",
     "source": "https://commons.wikimedia.org/wiki/File:Pulmonary_embolism_ECG.jpg",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "changes": "Уменьшенная копия Wikimedia, ширина до 500 px; содержание не изменено.",
+    "changes": "Уменьшенная копия Wikimedia, ширина до 500 px, формат WebP; содержание не изменено.",
     "material": "source-image",
-    "sha256": "508d1ea2299034053b818586649ec5707d9e6cf8258601b3e27d23c45d7e065a"
+    "sha256": "c62bca7a40f6606e5c66011d4d6206bc5e8a6ea300c2fc03e1167c2c6f39be2b"
   }
 ]);
