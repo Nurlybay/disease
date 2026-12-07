@@ -6,7 +6,7 @@ window.CASES.push({
   "title": "Боль в груди после простуды",
   "patient": {
     gender: "male",
-    "portrait": "media/patients/pericarditis-alimov.png",
+    "portrait": "media/patients/pericarditis-alimov.webp",
     "name": "Пациент, 31 год",
     "short": "31 л.",
     "reason": "Боль в груди после простуды",

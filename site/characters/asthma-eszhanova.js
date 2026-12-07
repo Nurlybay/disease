@@ -19,7 +19,7 @@ window.CASES.push({
     name: 'Пациентка Е., 24 года',
     short: 'Е., 24 г.',
     reason: 'Ночной кашель',
-    portrait: 'media/patients/asthma-eszhanova.png',
+    portrait: 'media/patients/asthma-eszhanova.webp',
     idleVideo: '',
     throatVideo: '',
     throatPoster: 'media/throat-poster.jpg',

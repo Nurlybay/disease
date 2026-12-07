@@ -6,7 +6,7 @@ window.CASES.push({
   "title": "Перебои в сердце и утомляемость",
   "patient": {
     gender: "male",
-    "portrait": "media/patients/af-nurgaliev.png",
+    "portrait": "media/patients/af-nurgaliev.webp",
     "name": "Пациент, 72 года",
     "short": "72 л.",
     "reason": "Перебои в сердце и утомляемость",

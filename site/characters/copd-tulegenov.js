@@ -7,7 +7,7 @@ window.CASES.push({
   "patient": {
     "gender": "male",
     "idleVideo": "media/patients/video/copd-tulegenov-idle.mp4",
-    "portrait": "media/patients/copd-tulegenov.png",
+    "portrait": "media/patients/copd-tulegenov.webp",
     "name": "Пациент, 63 года",
     "short": "63 года",
     "reason": "Одышка при привычной ходьбе",

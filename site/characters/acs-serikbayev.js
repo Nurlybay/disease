@@ -7,7 +7,7 @@ window.CASES.push({
   "patient": {
     "gender": "male",
     "idleVideo": "media/patients/video/acs-serikbayev-idle.mp4",
-    "portrait": "media/patients/acs-serikbayev.png",
+    "portrait": "media/patients/acs-serikbayev.webp",
     "name": "Пациент, 58 лет",
     "short": "58 лет",
     "reason": "Давящая боль в груди в покое",

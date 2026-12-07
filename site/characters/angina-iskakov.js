@@ -6,7 +6,7 @@ window.CASES.push({
   "title": "Дискомфорт за грудиной при ходьбе",
   "patient": {
     gender: "male",
-    "portrait": "media/patients/angina-iskakov.png",
+    "portrait": "media/patients/angina-iskakov.webp",
     "name": "Пациент, 59 лет",
     "short": "59 л.",
     "reason": "Дискомфорт за грудиной при ходьбе",

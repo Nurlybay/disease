@@ -6,9 +6,27 @@
   lang=['ru','kk','en'].includes(lang)?lang:'ru';
   try{localStorage.setItem('vp.language.v1',lang);}catch(e){}
   var originalTitle=document.title;
-  var dictionary={}, keys=[];
-  function selectDictionary(){dictionary=(lang==='en'?root.EN_MESSAGES:root.KK_MESSAGES)||{};keys=Object.keys(dictionary).filter(function(k){return k.length>=3;}).sort(function(a,b){return b.length-a.length;});if(cache)cache.clear();}
+  var dictionary={}, keys=[], stamp='', dictionaryVersion=0;
+  function selectDictionary(){dictionary=(lang==='en'?root.EN_MESSAGES:root.KK_MESSAGES)||{};keys=Object.keys(dictionary).filter(function(k){return k.length>=3;}).sort(function(a,b){return b.length-a.length;});if(cache)cache.clear();stamp=lang+':'+(++dictionaryVersion);}
   selectDictionary();
+  // Only the selected language's catalog is downloaded (each is ~0.5 MB); Russian needs none.
+  var LOCALE_VERSION='lazy-v1', GLOBALS={en:'EN_MESSAGES',kk:'KK_MESSAGES'}, pending={};
+  var scriptBase=typeof document!=='undefined'&&document.currentScript&&document.currentScript.src||(typeof location!=='undefined'?location.href:'');
+  function loadDictionary(value,done){
+    if(value==='ru'||root[GLOBALS[value]]||typeof document==='undefined'){done();return;}
+    if(pending[value]){pending[value].push(done);return;}
+    pending[value]=[done];
+    var script=document.createElement('script');
+    script.src=new URL('locales/'+value+'.js?v='+LOCALE_VERSION,scriptBase).href;
+    script.onload=script.onerror=function(){var callbacks=pending[value];pending[value]=null;callbacks.forEach(function(f){f();});};
+    document.head.appendChild(script);
+  }
+  if(!root[GLOBALS[lang]]&&lang!=='ru'&&typeof document!=='undefined'){
+    var html=document.documentElement,style=document.createElement('style');
+    style.textContent='html.i18n-pending body{visibility:hidden}';document.head.appendChild(style);html.classList.add('i18n-pending');
+    var reveal=function(){html.classList.remove('i18n-pending');}, fallback=setTimeout(reveal,4000);
+    loadDictionary(lang,function(){selectDictionary();clearTimeout(fallback);if(document.body&&observer)render();reveal();});
+  }
   var originals=new WeakMap(), attributes=new WeakMap(), observer, cache=new Map();
   function translate(text){
     if(lang==='ru'||typeof text!=='string')return text;
@@ -39,9 +57,9 @@
   function textNode(node){
     if(ignored(node.parentElement))return;
     var old=originals.get(node),text=node.nodeValue;
-    if(old&&text===old.rendered&&old.language===lang)return;
+    if(old&&text===old.rendered&&old.language===stamp)return;
     if(!old||text!==old.rendered)old={source:text};
-    old.rendered=translate(old.source);old.language=lang;
+    old.rendered=translate(old.source);old.language=stamp;
     if(text!==old.rendered)node.nodeValue=old.rendered;originals.set(node,old);
   }
   function element(el){
@@ -49,8 +67,8 @@
     var saved=attributes.get(el)||{};
     ['placeholder','title','aria-label','alt'].forEach(function(a){
       if(!el.hasAttribute(a))return;var val=el.getAttribute(a),old=saved[a];
-      if(old&&val===old.rendered&&old.language===lang)return;
-      if(!old||val!==old.rendered)old={source:val};old.rendered=translate(old.source);old.language=lang;
+      if(old&&val===old.rendered&&old.language===stamp)return;
+      if(!old||val!==old.rendered)old={source:val};old.rendered=translate(old.source);old.language=stamp;
       if(val!==old.rendered)el.setAttribute(a,old.rendered);saved[a]=old;
     });attributes.set(el,saved);
     if(el.tagName==='A'&&el.hasAttribute('href')){
@@ -89,9 +107,12 @@
   }
   function setLanguage(value){
     if(!['ru','kk','en'].includes(value))return;
-    lang=value;selectDictionary();try{localStorage.setItem('vp.language.v1',lang);}catch(e){}
+    lang=value;try{localStorage.setItem('vp.language.v1',lang);}catch(e){}
     var url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState(null,'',url);
-    render();root.dispatchEvent(new CustomEvent('languagechange',{detail:{language:lang}}));
+    loadDictionary(value,function(){
+      if(lang!==value)return;
+      selectDictionary();render();root.dispatchEvent(new CustomEvent('languagechange',{detail:{language:lang}}));
+    });
   }
   root.I18n={language:function(){return lang;},locale:function(){return {ru:'ru-RU',kk:'kk-KZ',en:'en-US'}[lang];},t:translate,setLanguage:setLanguage,
     audio:function(src){return (root.PATIENT_VOICES&&root.PATIENT_VOICES[lang]&&root.PATIENT_VOICES[lang][src])|| (lang==='ru'||(src&&src.indexOf('media/voice/')<0)?src:null);},render:render};

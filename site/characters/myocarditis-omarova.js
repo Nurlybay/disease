@@ -7,7 +7,7 @@ window.CASES.push({
   "patient": {
     "gender": "female",
     "idleVideo": "media/patients/video/myocarditis-omarova-idle.mp4",
-    "portrait": "media/patients/myocarditis-omarova.png",
+    "portrait": "media/patients/myocarditis-omarova.webp",
     "name": "Пациентка, 29 лет",
     "short": "29 лет",
     "reason": "Боль в груди и слабость после инфекции",

@@ -8,7 +8,7 @@ window.CASES.push({
     "gender": "female",
     "coughVideo": "media/patients/video/chronic-bronchitis-bekova-cough.mp4",
     "idleVideo": "media/patients/video/chronic-bronchitis-bekova-idle.mp4",
-    "portrait": "media/patients/chronic-bronchitis-bekova.png",
+    "portrait": "media/patients/chronic-bronchitis-bekova.webp",
     "name": "Пациентка, 46 лет",
     "short": "46 лет",
     "reason": "Длительный утренний кашель с мокротой",

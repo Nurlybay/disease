@@ -6,7 +6,7 @@ window.CASES.push({
   "title": "Повышенное давление на профосмотре",
   "patient": {
     gender: "male",
-    "portrait": "media/patients/hypertension-saparov.png",
+    "portrait": "media/patients/hypertension-saparov.webp",
     "name": "Пациент, 52 года",
     "short": "52 л.",
     "reason": "Повышенное давление на профосмотре",
